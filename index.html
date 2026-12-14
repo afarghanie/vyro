@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VYRO — Template banner wisuda & desain custom</title>
+<meta name="theme-color" content="#F0EFE0">
+<meta name="description" content="Pilih template banner wisuda atau susun brief desain custom untuk banner, lanyard, kartu, dan kebutuhan lainnya di VYRO.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="beranda">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arrow" viewBox="0 0 32 24"><path d="M1 12h28M19 2l10 10-10 10" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol></svg>
+<header><div class="wrap bar">
+<a class="logo" href="#beranda" aria-label="VYRO, make it visual, beranda"><span>VYRO</span><small>make it visual</small></a>
+<nav id="nav"><a href="#template">Template</a><a href="#custom">Desain custom</a><a href="#cara">Cara pesan</a><a href="#faq">FAQ</a></nav>
+<a class="shop" href="#template">Toko Lynk.id <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<button id="menu" aria-label="Menu navigasi" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</div></header>
+<main>
+<section class="wrap hero">
+<div class="copy">
+<h1>Banner wisuda<br>buat <span>bestie.<svg viewBox="0 0 300 25" aria-hidden="true"><path d="M3 21Q110 -3 295 10Q120 5 3 24Z" fill="currentColor"/></svg></span></h1>
+<p>Dari temen begadang sampai akhirnya wisuda. Pilih template siap pakai atau bikin desain custom buat momenmu.</p>
+<div class="actions"><a class="btn" href="#template">Lihat template <svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="link" href="#custom">Desain custom <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</div>
+<div class="picture"><img width="1254" height="1254" fetchpriority="high" src="assets/hero.webp" alt="Wisudawati memegang banner biru bertuliskan Happy Graduation, Nadia"><svg viewBox="0 0 75 86" aria-hidden="true"><path d="M5 45L20 2M22 55l39-34M31 76l42-6" fill="none" stroke="currentColor" stroke-width="7"/></svg></div>
+</section>
+<section class="wrap collection" id="template">
+<div class="row"><h2>Koleksi template</h2><div class="arrows"><button aria-label="Template sebelumnya">←</button><button aria-label="Template selanjutnya">→</button></div>
+<div class="filters" aria-label="Filter gaya" role="group"><button aria-pressed="true">Semua</button><button aria-pressed="false">Ceria</button><button aria-pressed="false">Elegan</button><button aria-pressed="false">Minimalis</button></div></div>
+<div id="cards"></div>
+</section>
+<section id="custom"><div class="wrap split">
+<div><h2>Desain custom</h2><p>Butuh lanyard buat panitia atau kartu ucapan buat bestie? Pilih jenis desainnya, terus ceritain idemu.</p>
+<img class="sample" src="assets/pass.svg" width="460" height="270" alt="Contoh lanyard VYRO dan kartu panitia acara"></div>
+<form>
+<label for="type">Mau bikin apa?</label>
+<select id="type"><option>Banner wisuda</option><option>Lanyard</option><option>Kartu</option><option>Desain lainnya</option></select>
+<label for="look">Gaya desain</label>
+<select id="look"><option>Ceria</option><option>Elegan</option><option>Minimalis</option><option>Bebas sesuai brief</option></select>
+<label for="brief">Detail desain</label>
+<textarea id="brief" required rows="4" maxlength="1500" placeholder="Misalnya, banner horizontal untuk tiga sahabat, warna biru, dengan tulisan “Akhirnya lulus!”"></textarea>
+<button class="btn">Lihat brief <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+</form>
+</div></section>
+<section class="wrap split info">
+<div id="cara"><h2>Cara pesan</h2>
+<h3>Pilih template</h3><p>Buka desain favoritmu. Cek harga, format file, dan bagian yang bisa diedit di Lynk.id. Setelah bayar, ikuti petunjuk akses di sana.</p>
+<h3>Pesan desain custom</h3><p>Isi <a href="#custom">brief desain</a>, lalu cek dan salin hasilnya. Kirim ke tim VYRO untuk bahas harga dan waktu pengerjaan sebelum pesan.</p></div>
+<div id="faq"><h2>Sering ditanyain</h2>
+<details><summary>Dapat banner fisik juga?</summary><p>Template VYRO berupa file digital. Kalau mau dibawa ke wisuda, kamu bisa cetak sendiri di percetakan pilihanmu.</p></details>
+<details><summary>Bisa ganti nama dan foto?</summary><p>Tergantung template yang kamu pilih. Cek deskripsi produk di Lynk.id buat tahu bagian yang bisa kamu ubah dan aplikasi yang dibutuhkan.</p></details>
+<details><summary>Bisa custom selain banner wisuda?</summary><p>Bisa. Pilih lanyard, kartu, atau “Desain lainnya” di formulir custom. Tulis jenis, ukuran, dan tema yang kamu mau.</p></details>
+<details><summary>Berapa harga desain custom?</summary><p>Tim VYRO perlu lihat brief kamu dulu untuk memastikan biaya dan waktu pengerjaan.</p></details></div>
+</section>
+</main>
+<footer><div class="wrap bar"><a class="logo" href="#beranda"><span>VYRO</span><small>make it visual</small></a><a href="#beranda">Kembali ke atas ↑</a></div></footer>
+<dialog aria-labelledby="title"><button id="close" aria-label="Tutup">×</button><h2 id="title"></h2><img id="preview" width="622" height="414" alt=""><p id="desc"></p><textarea id="result" aria-label="Ringkasan brief" readonly rows="7"></textarea><a id="buy" class="btn">Buka Lynk.id ↗</a><button class="btn" id="copy">Salin brief</button><p role="status" id="status"></p></dialog>
+</body></html>
